@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Nostalgischen Eiswagen oder Softeis für Hochzeiten, Geburtstage und Messen in Münster und im Münsterland anfragen.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Event Catering Münster">
+  <meta property="og:title" content="Eiswagen &amp; Softeis in Münster | Event Catering Münster">
+  <meta property="og:description" content="Nostalgischen Eiswagen oder Softeis für Hochzeiten, Geburtstage und Messen in Münster und im Münsterland anfragen.">
+  <title>Eiswagen &amp; Softeis in Münster | Event Catering Münster</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/src/style.css">
+  <script>
+    let savedTheme
+    try { savedTheme = localStorage.getItem('catering-theme') } catch {}
+    document.documentElement.dataset.theme = savedTheme === 'light' || savedTheme === 'dark'
+      ? savedTheme
+      : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  </script>
+</head>
+<body>
+  <header class="wrap header-inner">
+    <a class="wordmark" href="/">
+      <svg aria-hidden="true"><use href="/zeichen.svg#marke"></use></svg>
+      <span>Event Catering <span class="wordmark-place">Münster</span></span>
+    </a>
+  </header>
+  <main>
+    <section class="service-detail section" aria-labelledby="detail-title">
+      <div class="wrap service-detail-layout">
+        <div>
+          <a class="text-link" href="/#catering">Zurück zur Catering-Übersicht</a>
+          <h1 id="detail-title">Eiswagen &amp; Softeis für Ihre Feier</h1>
+          <p>Mit dem nostalgischen Eiswagen servieren wir Eis auf Hochzeiten, Geburtstagen und Messen in Münster und im Münsterland.</p>
+          <div class="service-detail-actions">
+            <a class="button button-primary" href="/?angebot=eis#anfrage">Catering-Angebot anfragen</a>
+          </div>
+        </div>
+        <figure>
+          <img src="/bilder/eiswagen.webp" width="500" height="333" alt="Nostalgischer Eiswagen mit rot-weiß gestreiftem Baldachin" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section service-detail-body">
+      <h2>Eiswagen oder Softeismaschine</h2>
+      <p>Neben dem Eiswagen bieten wir eine Softeismaschine für Veranstaltungen an. Geben Sie in Ihrer Anfrage an, welche Variante Sie bevorzugen und wie viele Gäste Sie erwarten.</p>
+      <a class="text-link" href="/imbisswagen/">Imbisswagen entdecken <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#pfeil"></use></svg></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav class="wrap footer-nav" aria-label="Rechtliches">
+      <a href="https://event-catering-muenster.de/impressum/">Impressum</a>
+      <a href="https://event-catering-muenster.de/datenschutz/">Datenschutz</a>
+    </nav>
+  </footer>
+</body>
+</html>

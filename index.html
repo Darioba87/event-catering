@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Mobiles Catering in Münster und im Münsterland mit Imbisswagen, nostalgischem Eiswagen und Softeis für Firmenfeiern, Hochzeiten und Geburtstage.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Event Catering Münster">
+  <meta property="og:title" content="Imbisswagen &amp; Eiswagen in Münster | Event Catering Münster">
+  <meta property="og:description" content="Mobiles Catering in Münster und im Münsterland mit Imbisswagen, nostalgischem Eiswagen und Softeis für Firmenfeiern, Hochzeiten und Geburtstage.">
+  <meta name="theme-color" content="#f5f2e3">
+  <title>Imbisswagen &amp; Eiswagen in Münster | Event Catering Münster</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preload" href="/schriften/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    let savedTheme
+    try { savedTheme = localStorage.getItem('catering-theme') } catch {}
+    document.documentElement.dataset.theme = savedTheme === 'light' || savedTheme === 'dark'
+      ? savedTheme
+      : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body id="start">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header" data-over-hero>
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#start">
+        <svg aria-hidden="true"><use href="/zeichen.svg#marke"></use></svg>
+        <span>Event Catering <span class="wordmark-place">Münster</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="hauptnavigation" hidden>
+        <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#menue"></use></svg>
+        <span class="sr-only">Menü</span>
+      </button>
+      <nav class="site-nav" id="hauptnavigation" aria-label="Hauptnavigation">
+        <a href="#catering">Catering</a>
+        <a href="#impressionen">Impressionen</a>
+        <a href="#referenzen">Referenzen</a>
+        <a href="#fragen">Fragen</a>
+        <div class="theme-switch" role="group" aria-label="Farbschema" hidden>
+          <button type="button" data-theme-option="light" aria-pressed="true">
+            <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#sonne"></use></svg>Hell
+          </button>
+          <button type="button" data-theme-option="dark" aria-pressed="false">
+            <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#mond"></use></svg>Dunkel
+          </button>
+        </div>
+      </nav>
+      <a class="button button-primary header-cta" href="#anfrage" aria-label="Zur Demo der Catering-Anfrage">Zur Demo</a>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-inner">
+          <h1 id="hero-title">Imbisswagen und Eis für Ihre Feier.</h1>
+          <div class="hero-copy">
+            <p>Pommes und Currywurst frisch vom Wagen, Eis aus dem Nostalgiewagen. Für Ihre Feier in Münster und im Münsterland.</p>
+            <div class="hero-actions flex flex-wrap items-center">
+              <a class="button button-primary" href="#anfrage" aria-describedby="hero-demo">Catering anfragen</a>
+              <a class="hero-link" href="#catering">Angebote entdecken <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#unten"></use></svg></a>
+            </div>
+            <p class="hero-note" id="hero-demo">Anfrage als Demo, ohne Versand.</p>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <div class="hero-backdrop" aria-hidden="true"></div>
+          <div class="hero-stage" id="wagen-ansicht">
+            <div class="hero-photo">
+              <img src="/bilder/imbisswagen-freisteller.webp" width="1260" height="840" fetchpriority="high" alt="Imbisswagen von Event Catering Münster mit geöffneter Ausgabe">
+              <span class="hero-hatch" aria-hidden="true"></span>
+            </div>
+          </div>
+          <figcaption class="sr-only">Fotomontage des Imbisswagens</figcaption>
+        </figure>
+        <div class="hero-controls">
+          <span class="hero-credit" aria-hidden="true">Fotomontage</span>
+          <div class="hero-tools" hidden>
+            <button type="button" class="hero-detail" aria-controls="wagen-ansicht" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#detail"></use></svg>Ausgabe im Detail
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="familienbetrieb" aria-labelledby="intro-title">
+      <div class="wrap">
+        <div class="intro-layout">
+          <h2 id="intro-title">Ein Familienbetrieb aus Münster</h2>
+          <div class="intro-copy">
+            <p class="intro-lead">Seit über 20 Jahren sind wir mit unseren Imbiss- und Eiswagen in Münster und im Münsterland unterwegs.</p>
+            <p>Unter dem Namen Pommes Män bereiten wir holländische Pommes, Currywurst und weitere Imbissklassiker direkt am Wagen zu. Ihre Gäste bestellen an der Ausgabe und können bei der Zubereitung zusehen.</p>
+          </div>
+        </div>
+        <ul class="occasions" role="list" aria-label="Anlässe">
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="/zeichen.svg#firmenfeier"></use></svg>Firmenfeiern</h3>
+            <p>Frisch zubereitete Imbissklassiker fürs Team, vom Sommerfest bis zur Weihnachtsfeier.</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="/zeichen.svg#hochzeit"></use></svg>Hochzeiten</h3>
+            <p>Eine süße Pause für Ihre Gäste mit Eis aus unserem Nostalgiewagen.</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="/zeichen.svg#geburtstag"></use></svg>Geburtstage</h3>
+            <p>Für Ihre Geburtstagsrunde können Sie Imbissklassiker und Eis kombinieren.</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="/zeichen.svg#strassenfest"></use></svg>Straßenfeste</h3>
+            <p>Wer über das Fest schlendert, kann sich direkt am Wagen Pommes oder Currywurst holen.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="services section" id="catering" aria-labelledby="catering-title" tabindex="-1">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="catering-title">Wählen Sie Ihr Catering</h2>
+          <p>Imbissklassiker frisch vom Wagen, Eis zum Nachtisch oder beides für Ihre Veranstaltung.</p>
+        </div>
+        <div class="service-spread">
+          <article class="service-option" id="imbiss" tabindex="-1">
+            <img src="/bilder/imbisswagen.webp" alt="Blick in den Imbisswagen von Pommes Män mit Küchentheke und Speisekarte" width="1200" height="675" loading="lazy" decoding="async">
+            <div class="service-copy">
+              <h3>Imbisswagen</h3>
+              <p>Holländische Pommes, Currywurst und weitere Klassiker. Zum Imbisswagen können Sie beispielsweise eine vegetarische Champignonpfanne dazubuchen.</p>
+              <div class="service-actions">
+                <a class="button button-primary" href="#anfrage" aria-label="Catering-Angebot anfragen für den Imbisswagen">Catering-Angebot anfragen</a>
+                <a class="button service-details-button" href="/imbisswagen/">Imbisswagen entdecken <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#pfeil"></use></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="service-option" id="eis" tabindex="-1">
+            <img src="/bilder/eiswagen.webp" alt="Nostalgischer Eiswagen mit rot-weiß gestreiftem Baldachin" width="500" height="333" loading="lazy" decoding="async">
+            <div class="service-copy">
+              <h3>Eiswagen &amp; Softeis</h3>
+              <p>Unser nostalgischer Eiswagen kommt zu Hochzeiten, Geburtstagen und Messen. Für Veranstaltungen bieten wir auch eine Softeismaschine an.</p>
+              <div class="service-actions">
+                <a class="button button-primary" href="#anfrage" aria-label="Catering-Angebot anfragen für Eiswagen &amp; Softeis">Catering-Angebot anfragen</a>
+                <a class="button service-details-button" href="/eiswagen-softeis/">Eiswagen &amp; Softeis entdecken <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#pfeil"></use></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="flavor section" id="geschmack" aria-labelledby="flavor-title">
+      <div class="wrap flavor-layout">
+        <div class="flavor-content">
+          <h2 id="flavor-title">Was am Wagen auf den Teller kommt</h2>
+          <p>Ihre Gäste sehen, wie ihr Essen zubereitet wird, und bestellen direkt am Wagen. Viele Saucen machen wir selbst.</p>
+          <dl class="menu-lines">
+            <div><dt>Holländische Pommes</dt><dd>Mit eigener Gewürzmischung</dd></div>
+            <div><dt>Currywurst vom Grill</dt><dd>Mit hausgemachter Currysauce</dd></div>
+            <div><dt>Champignonpfanne</dt><dd>Mit Zwiebeln und Knoblauchsauce</dd></div>
+          </dl>
+        </div>
+        <figure class="flavor-photo">
+          <div class="flavor-images">
+            <img src="/bilder/streetfood-mobil.webp" width="800" height="627" loading="lazy" decoding="async" alt="Currywurst mit Currysauce und goldbraunen Pommes in einer Papierschale">
+            <img src="/bilder/champignons.webp" width="840" height="1050" loading="lazy" decoding="async" alt="Gebratene Champignons mit Zwiebeln in einer gusseisernen Pfanne">
+          </div>
+          <figcaption>Illustrative Servierbeispiele</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="impressions section" id="impressionen" aria-labelledby="impressions-title" tabindex="-1">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="impressions-title">Catering im Einsatz</h2>
+          <p>Vom Sommerfest im Münsterland bis zur DKM-Messe in Dortmund.</p>
+        </div>
+        <div class="gallery">
+          <figure>
+            <div class="gallery-photo"><img src="/bilder/sommerfest.webp" alt="Gäste am Imbisswagen bei einem Sommerfest" width="710" height="532" loading="lazy" decoding="async"></div>
+            <figcaption>Imbisswagen beim Sommerfest im Münsterland</figcaption>
+          </figure>
+          <figure>
+            <div class="gallery-photo"><img src="/bilder/skyrun.webp" alt="Das Cateringteam mit den Moderatoren vor dem Imbisswagen beim LVM Skyrun" width="710" height="533" loading="lazy" decoding="async"></div>
+            <figcaption>LVM Skyrun Münster</figcaption>
+          </figure>
+          <figure>
+            <div class="gallery-photo"><img src="/bilder/messe.webp" alt="Eiswagen in einer Messehalle" width="710" height="399" loading="lazy" decoding="async"></div>
+            <figcaption>Eiswagen bei der DKM-Messe in Dortmund</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section references" id="referenzen" aria-labelledby="references-title" tabindex="-1">
+      <div class="references-heading">
+        <h2 id="references-title">Ausgewählte Referenzen</h2>
+        <p>Vom Sommerfest über den Spieltag bis zur Fachmesse. Diese Unternehmen, Vereine und Organisationen haben wir mit unseren Imbiss- oder Eiswagen betreut.</p>
+      </div>
+      <div class="reference-carousel">
+        <div class="reference-window">
+          <ul class="reference-list" id="referenzlogos" role="list" aria-label="Referenzlogos" tabindex="0">
+            <li>
+              <img class="reference-logo" src="/bilder/referenzen/lvm.webp" alt="" width="360" height="154" loading="lazy" decoding="async">
+              <strong>LVM Münster</strong>
+              <p>Sommerfest und LVM Skyrun</p>
+            </li>
+            <li>
+              <img class="reference-logo" src="/bilder/referenzen/usc.webp" alt="" width="189" height="188" loading="lazy" decoding="async">
+              <strong>USC Münster</strong>
+              <p>Imbisswagen in Berg Fidel</p>
+            </li>
+            <li>
+              <img class="reference-logo" src="/bilder/referenzen/generali.webp" alt="" width="245" height="200" loading="lazy" decoding="async">
+              <strong>Generali</strong>
+              <p>Eiswagen bei der DKM-Messe in Dortmund</p>
+            </li>
+            <li>
+              <img class="reference-logo" src="/bilder/referenzen/johanniter.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+              <strong>Die Johanniter</strong>
+            </li>
+          </ul>
+        </div>
+        <div class="reference-controls" hidden>
+          <button type="button" class="reference-previous" aria-label="Vorherige Referenz" aria-controls="referenzlogos">
+            <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#pfeil"></use></svg>
+          </button>
+          <button type="button" class="reference-playback" aria-controls="referenzlogos">Pause</button>
+          <button type="button" aria-label="Nächste Referenz" aria-controls="referenzlogos">
+            <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#pfeil"></use></svg>
+          </button>
+        </div>
+        <p class="sr-only" id="referenzstatus" role="status"></p>
+      </div>
+      <a class="button button-primary" href="https://event-catering-muenster.de/referenzen/">Weitere Referenzen ansehen <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#extern"></use></svg></a>
+    </section>
+
+    <section class="process section" id="ablauf" aria-labelledby="ablauf-title">
+      <div class="wrap process-layout">
+        <h2 id="ablauf-title">Ihre Anfrage in drei Schritten</h2>
+        <ol class="steps" role="list">
+          <li><span class="step-number" aria-hidden="true">1</span><div><h3>Eckdaten angeben</h3><p>Nennen Sie uns das Datum, den Veranstaltungsort und die voraussichtliche Gästezahl.</p></div></li>
+          <li><span class="step-number" aria-hidden="true">2</span><div><h3>Angebot ansehen</h3><p>Auf Basis Ihrer Angaben erhalten Sie unverbindliche Vorschläge für Ihr Catering.</p></div></li>
+          <li><span class="step-number" aria-hidden="true">3</span><div><h3>Details abstimmen</h3><p>Wenn das Angebot passt, besprechen wir die weiteren Details für Ihre Veranstaltung.</p></div></li>
+        </ol>
+        <a class="button button-primary" href="#anfrage">Zur Catering-Anfrage <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#unten"></use></svg></a>
+      </div>
+    </section>
+
+    <section class="faq section" id="fragen" aria-labelledby="fragen-title" tabindex="-1">
+      <div class="wrap faq-layout">
+        <h2 id="fragen-title">Häufige Fragen</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Für welche Anlässe kommen die Wagen?</summary>
+            <p>Unsere Imbiss- und Eiswagen kommen unter anderem zu Firmenfeiern, Hochzeiten, Geburtstagen, Straßenfesten und Messen.</p>
+          </details>
+          <details>
+            <summary>Gibt es vegetarische Speisen?</summary>
+            <p>Ja. Zum Imbisswagen können Sie beispielsweise eine frische Champignonpfanne dazubuchen. Weitere Wünsche können Sie bei der Abstimmung ansprechen.</p>
+          </details>
+          <details>
+            <summary>Braucht der Imbisswagen Starkstrom?</summary>
+            <p>Für Beleuchtung und Kleingeräte reicht eine haushaltsübliche Steckdose. Grill und Fritteuse werden mit Gas betrieben. Die Stellfläche und den Anschluss stimmen wir mit Ihnen ab.</p>
+          </details>
+          <details>
+            <summary>Welche Angaben sind für ein Angebot nötig?</summary>
+            <p>Datum, Veranstaltungsort und Gästezahl helfen uns, Ihr Catering einzuschätzen. Wenn Sie schon wissen, ob Sie einen Imbisswagen, Eis oder beides möchten, geben Sie das gerne an.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="inquiry section" id="anfrage" aria-labelledby="anfrage-title" tabindex="-1">
+      <div class="wrap inquiry-layout">
+        <div class="inquiry-intro">
+          <h2 id="anfrage-title">Catering für Ihre Feier anfragen</h2>
+          <p>Ob Firmenfeier, Hochzeit oder Geburtstag in Münster und im Münsterland: Am <a href="#imbiss">Imbisswagen</a> bereiten wir Pommes und Currywurst direkt für Ihre Gäste zu. Für eine süße Pause können Sie den <a href="#eis">nostalgischen Eiswagen oder Softeis</a> anfragen.</p>
+          <p>Mit Datum, Veranstaltungsort und Gästezahl können wir einschätzen, welches Catering zu Ihrer Feier passt.</p>
+        </div>
+        <div class="inquiry-panel">
+          <form id="anfrage-form" aria-describedby="demo-hinweis pflichtfelder">
+            <fieldset disabled>
+              <legend>Catering-Anfrage ausprobieren</legend>
+              <p class="form-instructions" id="demo-hinweis">Eine Demo mit Beispieldaten. Ihre Angaben bleiben im Browser.</p>
+              <p class="form-instructions" id="pflichtfelder">Felder mit * sind Pflichtfelder.</p>
+              <div class="form-grid">
+                <div class="form-field form-wide">
+                  <label for="angebot">Gewünschtes Catering <span aria-hidden="true">*</span></label>
+                  <select id="angebot" aria-describedby="angebot-hinweis angebot-fehler" required>
+                    <option value="">Bitte auswählen</option>
+                    <option value="imbiss">Imbisswagen</option>
+                    <option value="eis">Eiswagen oder Softeis</option>
+                    <option value="beides">Imbiss und Eis</option>
+                    <option value="offen">Noch offen</option>
+                  </select>
+                  <p class="form-hint" id="angebot-hinweis">Wählen Sie, was Sie für Ihre Feier planen.</p>
+                  <p class="form-error" id="angebot-fehler" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="datum">Veranstaltungsdatum <span aria-hidden="true">*</span></label>
+                  <input id="datum" type="date" aria-describedby="datum-fehler" required>
+                  <p class="form-error" id="datum-fehler" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="gaeste">Gästezahl <span aria-hidden="true">*</span></label>
+                  <input id="gaeste" type="number" min="1" step="1" inputmode="numeric" placeholder="z. B. 100" aria-describedby="gaeste-fehler" required>
+                  <p class="form-error" id="gaeste-fehler" hidden></p>
+                </div>
+                <div class="form-field form-wide">
+                  <label for="ort">Veranstaltungsort <span aria-hidden="true">*</span></label>
+                  <input id="ort" type="text" placeholder="z. B. Münster" pattern=".*\S.*" maxlength="100" aria-describedby="ort-fehler" required>
+                  <p class="form-error" id="ort-fehler" hidden></p>
+                </div>
+                <div class="form-field form-wide">
+                  <label for="wuensche">Wünsche und Fragen <span class="form-optional">(optional)</span></label>
+                  <p class="form-hint" id="wuensche-hinweis">Zum Beispiel zur Speisenauswahl oder zum Ablauf. Bis zu 1.000 Zeichen.</p>
+                  <textarea id="wuensche" rows="4" maxlength="1000" aria-describedby="wuensche-hinweis"></textarea>
+                  <span class="form-count" id="wuensche-zaehler" aria-hidden="true">0 / 1.000</span>
+                </div>
+              </div>
+              <button class="button button-primary" type="submit">Demo-Anfrage prüfen <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#pfeil"></use></svg></button>
+            </fieldset>
+          </form>
+          <noscript><p>Für die Anfrage-Demo muss JavaScript aktiviert sein.</p></noscript>
+          <div id="anfrage-ergebnis" hidden>
+            <h3 tabindex="-1">Ihre Demo-Anfrage im Überblick</h3>
+            <p>Ihre Angaben wurden nicht übermittelt.</p>
+            <dl class="inquiry-summary">
+              <div><dt>Catering</dt><dd id="ergebnis-angebot"></dd></div>
+              <div><dt>Datum</dt><dd id="ergebnis-datum"></dd></div>
+              <div><dt>Gästezahl</dt><dd id="ergebnis-gaeste"></dd></div>
+              <div><dt>Veranstaltungsort</dt><dd id="ergebnis-ort"></dd></div>
+              <div id="ergebnis-zusatz" hidden><dt>Wünsche und Fragen</dt><dd id="ergebnis-wuensche"></dd></div>
+            </dl>
+            <div class="inquiry-actions">
+              <button type="button" class="button button-primary" id="anfrage-bearbeiten">Angaben bearbeiten</button>
+              <button type="button" class="text-link" id="anfrage-neu">Neue Demo-Anfrage</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <a class="wordmark" href="#start">
+          <svg aria-hidden="true"><use href="/zeichen.svg#marke"></use></svg>
+          <span>Event Catering <span class="wordmark-place">Münster</span></span>
+        </a>
+        <address>Ostenbree 1<br>48157 Münster<br><a href="tel:+492516207068">0251 6207068</a><br><a href="mailto:info@event-catering-muenster.de">info@event-catering-muenster.de</a></address>
+        <nav class="footer-nav" aria-label="Servicenavigation">
+          <a href="#catering">Catering</a>
+          <a href="#impressionen">Impressionen</a>
+          <a href="#anfrage">Anfrage-Demo</a>
+        </nav>
+      </div>
+      <div class="footer-legal">
+        <a class="footer-top" href="#start">Nach oben <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#unten"></use></svg></a>
+        <nav class="flex flex-wrap" aria-label="Rechtliches">
+          <a href="https://event-catering-muenster.de/impressum/">Impressum</a>
+          <a href="https://event-catering-muenster.de/datenschutz/">Datenschutz</a>
+          <a href="https://event-catering-muenster.de/agb-allgemeine-geschaeftsbedingungen/">AGB</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

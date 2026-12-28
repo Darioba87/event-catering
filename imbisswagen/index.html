@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Mobiles Catering in Münster und im Münsterland mit holländischen Pommes, Currywurst und weiteren Klassikern frisch vom Imbisswagen.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Event Catering Münster">
+  <meta property="og:title" content="Imbisswagen mieten in Münster | Event Catering Münster">
+  <meta property="og:description" content="Mobiles Catering in Münster und im Münsterland mit holländischen Pommes, Currywurst und weiteren Klassikern frisch vom Imbisswagen.">
+  <title>Imbisswagen mieten in Münster | Event Catering Münster</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/src/style.css">
+  <script>
+    let savedTheme
+    try { savedTheme = localStorage.getItem('catering-theme') } catch {}
+    document.documentElement.dataset.theme = savedTheme === 'light' || savedTheme === 'dark'
+      ? savedTheme
+      : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  </script>
+</head>
+<body>
+  <header class="wrap header-inner">
+    <a class="wordmark" href="/">
+      <svg aria-hidden="true"><use href="/zeichen.svg#marke"></use></svg>
+      <span>Event Catering <span class="wordmark-place">Münster</span></span>
+    </a>
+  </header>
+  <main>
+    <section class="service-detail section" aria-labelledby="detail-title">
+      <div class="wrap service-detail-layout">
+        <div>
+          <a class="text-link" href="/#catering">Zurück zur Catering-Übersicht</a>
+          <h1 id="detail-title">Imbisswagen für Ihre Feier</h1>
+          <p>Pommes Män bringt den Imbisswagen zu Firmenfeiern, Hochzeiten und Geburtstagen in Münster und im Münsterland. Ihre Gäste bestellen direkt am Wagen und können bei der Zubereitung zusehen.</p>
+          <div class="service-detail-actions">
+            <a class="button button-primary" href="/?angebot=imbiss#anfrage">Catering-Angebot anfragen</a>
+          </div>
+        </div>
+        <figure>
+          <img src="/bilder/imbisswagen.webp" width="1200" height="675" alt="Küchentheke und Speisekarte im Imbisswagen von Pommes Män" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section service-detail-body">
+      <h2>Was am Wagen serviert wird</h2>
+      <p>Zu den Klassikern gehören holländische Pommes mit eigener Gewürzmischung und Currywurst vom Grill mit hausgemachter Currysauce. Eine vegetarische Champignonpfanne können Sie zum Imbisswagen dazubuchen.</p>
+      <a class="text-link" href="/eiswagen-softeis/">Eiswagen &amp; Softeis entdecken <svg class="icon" aria-hidden="true"><use href="/zeichen.svg#pfeil"></use></svg></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav class="wrap footer-nav" aria-label="Rechtliches">
+      <a href="https://event-catering-muenster.de/impressum/">Impressum</a>
+      <a href="https://event-catering-muenster.de/datenschutz/">Datenschutz</a>
+    </nav>
+  </footer>
+</body>
+</html>

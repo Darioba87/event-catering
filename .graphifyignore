@@ -1,0 +1,12 @@
+.git/
+.agents/
+.aws/
+.codex/
+.impeccable/
+.env*
+*.local
+node_modules/
+dist/
+graphify-out/
+public/
+praesentation/

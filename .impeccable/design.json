@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T14:15:08.882321+00:00",
+  "title": "Design System: Event Catering Münster",
+  "extensions": {
+    "motion": [
+      {
+        "name": "faq-toggle",
+        "value": ".24s ease",
+        "purpose": "Rückmeldung beim Aufklappen einer FAQ"
+      },
+      {
+        "name": "hero-hatch",
+        "value": "opacity .22s ease, transform .24s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Mausgeste wird als Lichtreflex in der Ausgabeöffnung sichtbar. Bei Touch und reduzierter Bewegung bleibt das Foto statisch."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "form-columns",
+        "value": "540px"
+      },
+      {
+        "name": "offer-columns",
+        "value": "640px"
+      },
+      {
+        "name": "gallery-columns",
+        "value": "650px"
+      },
+      {
+        "name": "editorial-columns",
+        "value": "768px"
+      },
+      {
+        "name": "inquiry-columns",
+        "value": "850px"
+      },
+      {
+        "name": "navigation-desktop",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primäre Aktion",
+      "kind": "button",
+      "description": "Gefüllte Hauptaktion in Anfrage und Navigation.",
+      "html": "<button class=\"ds-button\">Catering anfragen</button>",
+      "css": ".ds-button {\n  background: #40584a; color: #faf8ef; min-height: 3.2rem;\n  padding: .8rem 1.15rem; border: 1px solid transparent; border-radius: .2rem;\n  font: 800 .88rem/1.65 \"Inter var\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, sans-serif; cursor: pointer;\n}\n.ds-button:hover, .ds-button:active { background: #45422a; }\n.ds-button:focus-visible { outline: 3px solid #274c3b; outline-offset: 4px; }",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Angebotslink",
+      "kind": "custom",
+      "description": "Unterstrichener Verweis auf einem hellen Hintergrund.",
+      "html": "<a class=\"ds-link\" href=\"#catering\">Unser Catering-Angebot</a>",
+      "css": ".ds-link { color: #40584a; display: inline-flex; align-items: center; min-height: 2.75rem; font: 800 .88rem \"Inter var\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, sans-serif; text-decoration: underline; text-underline-offset: .3em; } .ds-link:hover, .ds-link:active { text-decoration-thickness: 2px; } .ds-link:focus-visible { outline: 3px solid #274c3b; outline-offset: 4px; }"
+    },
+    {
+      "name": "Anfragefeld",
+      "kind": "input",
+      "description": "Dauerhaft beschriftetes Eingabefeld.",
+      "html": "<label class=\"ds-label\">Veranstaltungsort<input class=\"ds-field\" placeholder=\"z. B. Münster\"></label>",
+      "css": ".ds-label { display: grid; gap: .23rem; color: #45422a; font: 800 .84rem \"Inter var\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, sans-serif; } .ds-field { min-height: 2.85rem; padding: .45rem .65rem; border: 1px solid #586e60; border-radius: .16rem; background: #fffdf7; color: #45422a; font: 550 1rem \"Inter var\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, sans-serif; } .ds-field:hover { border-color: #45422a; } .ds-field:focus-visible { outline: 3px solid #274c3b; outline-offset: 4px; }"
+    },
+    {
+      "name": "Aufklappbare Frage",
+      "kind": "custom",
+      "description": "Aufklappbare Zeile mit nativem HTML-Zustand.",
+      "html": "<details class=\"ds-faq\"><summary>Braucht der Imbisswagen Starkstrom?</summary><p>Eine haushaltsübliche Steckdose reicht aus.</p></details>",
+      "css": ".ds-faq { border-block: 1px solid #67908c; color: #45422a; font-family: \"Inter var\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, sans-serif; } .ds-faq summary { cursor: pointer; padding: .85rem 0; font-weight: 800; } .ds-faq summary:hover { color: #40584a; } .ds-faq summary:focus-visible { outline: 3px solid #274c3b; outline-offset: 4px; }"
+    },
+    {
+      "name": "Anfragefläche",
+      "kind": "custom",
+      "description": "Helle Fläche für Anfrage und Bestätigung.",
+      "html": "<div class=\"ds-panel\"><strong>Catering anfragen</strong><p>Gewünschtes Catering, Veranstaltungsdatum, Gästezahl und Veranstaltungsort.</p></div>",
+      "css": ".ds-panel { background: #faf8ef; color: #45422a; padding: clamp(1.2rem, 3.15vw, 2.6rem); font: 400 1rem/1.65 \"Inter var\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, sans-serif; } .ds-panel strong { font: 500 clamp(1.6rem, 3vw, 2.15rem)/1.08 \"Inter var\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Helvetica, sans-serif; }",
+      "refersTo": "inquiry-panel"
+    }
+  ],
+  "narrative": {
+    "overview": "Der freigestellte Imbisswagen eröffnet den Auftritt. Die Fotomontage wechselt mit dem Farbschema zwischen Tages- und Abendstimmung. Zwei gleichwertige Angebote führen zur Anfrage. Die Speisen und die dokumentierten Veranstaltungen erhalten eigene Bildstrecken.",
+    "keyCharacteristics": [
+      "Großformatiger Einstieg mit dem Imbisswagen von Event Catering Münster",
+      "Creme und Salbei im hellen Farbschema, Tannengrün im dunklen Farbschema",
+      "Sachliche Bildunterschriften und geradlinige Bildkanten"
+    ],
+    "dos": [
+      "Bildausschnitte auf Speisen, Fahrzeuge und erkennbare Personen im Motiv abstimmen.",
+      "Originalaufnahmen und generierte Motive über Bildunterschriften kenntlich machen.",
+      "Handlungslinks mit ihrem konkreten Ziel beschriften."
+    ]
+  }
+}
